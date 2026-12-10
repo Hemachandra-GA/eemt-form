@@ -105,7 +105,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 <body>
   <div class="container">
     <div class="card header-card">
-      <h1>EEMT 2027 Prelims - Exam Portal</h1>
+      <h1>EEMT 2027 Prelims - Class 5 Exam</h1>
       <p class="sub">Enter your details below to open your exam paper in Google Forms.</p>
     </div>
 
@@ -144,11 +144,6 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
           <select name="student_class" required>
             <option value="">-- Select Class --</option>
             <option value="Class 5" <?= (($_POST['student_class'] ?? '') === 'Class 5') ? 'selected' : '' ?>>Class 5</option>
-            <option value="Class 6" <?= (($_POST['student_class'] ?? '') === 'Class 6') ? 'selected' : '' ?>>Class 6</option>
-            <option value="Class 7" <?= (($_POST['student_class'] ?? '') === 'Class 7') ? 'selected' : '' ?>>Class 7</option>
-            <option value="Class 8" <?= (($_POST['student_class'] ?? '') === 'Class 8') ? 'selected' : '' ?>>Class 8</option>
-            <option value="Class 9" <?= (($_POST['student_class'] ?? '') === 'Class 9') ? 'selected' : '' ?>>Class 9</option>
-            <option value="Class 10" <?= (($_POST['student_class'] ?? '') === 'Class 10') ? 'selected' : '' ?>>Class 10</option>
           </select>
         </div>
 
