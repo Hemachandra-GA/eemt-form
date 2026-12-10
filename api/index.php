@@ -1,1 +1,1 @@
-go to this link <button type="button" onclick="window.location.href='/exam-entry.php'">Click Me</button>
+go to this link <button type="button" onclick="window.location.href='/exam-form.php'">Click Me</button>

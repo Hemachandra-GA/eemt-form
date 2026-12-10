@@ -5,6 +5,8 @@
     }
   },
   "routes": [
+    { "src": "^/exam-form\\.php$", "dest": "/api/exam-entry.php" },
+    { "src": "^/exam-entry\\.php$", "dest": "/api/exam-entry.php" },
     { "src": "/(.*)", "dest": "/api/index.php" }
   ]
 }
