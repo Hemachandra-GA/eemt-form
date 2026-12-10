@@ -2,7 +2,7 @@
 // ==========================================
 // 1. GOOGLE FORM CONFIGURATION
 // ==========================================
-$GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSewa8UkbYDeR4c4kNwwx6TIPLUz56kztglBuRyndr8KVkZ4vQ/viewform?usp=pp_url&entry.2013121945=TEST_NAME&entry.1109089036=TEST_DIST&entry.1983408688=TEST_MANDAL&entry.1704630527=TEST_SCHOOL&entry.686942432=Class+5";
+$GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSewa8UkbYDeR4c4kNwwx6TIPLUz56kztglBuRyndr8KVkZ4vQ/viewform?usp=pp_url";
 
 $ENTRY_NAME     = "entry.2013121945"; // Replace with Student Name entry ID
 $ENTRY_DISTRICT = "entry.1109089036"; // Replace with District entry ID
