@@ -9,6 +9,7 @@ $ENTRY_DISTRICT = "entry.1109089036"; // Replace with District entry ID
 $ENTRY_MANDAL   = "entry.1983408688"; // Replace with Mandal entry ID
 $ENTRY_SCHOOL   = "entry.1704630527"; // Replace with School entry ID
 $ENTRY_CLASS    = "entry.686942432"; // Replace with Class entry ID
+$ENTRY_HALL_TICKET = "entry.1649556399";
 
 $errorMsg = "";
 
@@ -21,8 +22,9 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     $mandal       = trim($_POST["mandal"] ?? "");
     $school       = trim($_POST["school"] ?? "");
     $studentClass = trim($_POST["student_class"] ?? "");
+    $hallTicketNumber = trim($_POST["hall_ticket_number"] ?? "");
 
-    if ($studentName === "" || $district === "" || $mandal === "" || $school === "" || $studentClass === "") {
+    if ($studentName === "" || $district === "" || $mandal === "" || $school === "" || $studentClass === "" || $hallTicketNumber === "") {
         $errorMsg = "Please fill in all required fields before proceeding to the exam.";
     } else {
         $redirectUrl = $GOOGLE_FORM_URL
@@ -30,7 +32,8 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             . "&" . $ENTRY_DISTRICT . "=" . rawurlencode($district)
             . "&" . $ENTRY_MANDAL   . "=" . rawurlencode($mandal)
             . "&" . $ENTRY_SCHOOL   . "=" . rawurlencode($school)
-            . "&" . $ENTRY_CLASS    . "=" . rawurlencode($studentClass);
+            . "&" . $ENTRY_CLASS    . "=" . rawurlencode($studentClass)
+            . "&" . $ENTRY_HALL_TICKET . "=" . rawurlencode($hallTicketNumber);
 
         header("Location: " . $redirectUrl);
         exit;
@@ -147,6 +150,11 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             <option value="Class 9" <?= (($_POST['student_class'] ?? '') === 'Class 9') ? 'selected' : '' ?>>Class 9</option>
             <option value="Class 10" <?= (($_POST['student_class'] ?? '') === 'Class 10') ? 'selected' : '' ?>>Class 10</option>
           </select>
+        </div>
+
+        <div class="field">
+          <label>Hall Ticket Number <span class="req">*</span></label>
+          <input type="text" name="hall_ticket_number" required placeholder="Enter your hall ticket number" value="<?= htmlspecialchars($_POST['hall_ticket_number'] ?? '') ?>">
         </div>
 
         <button type="submit" class="btn">Proceed to Exam</button>
